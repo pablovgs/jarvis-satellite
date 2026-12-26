@@ -1,0 +1,8 @@
+secrets.h
+.env
+*.db
+.pio/
+.vscode/
+__pycache__/
+.pytest_cache/
+.venv/
